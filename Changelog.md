@@ -1,3 +1,26 @@
+# v[0.2.0](https://github.com/weiseng18/alphabet/releases/tag/0.2.0) - 2021-01-19
+
+This update mainly features the letter and word menus, and functionality related to them. It also features more types of notifications so that the game is somewhat interactive.
+
+## Content update
+- create letter and word menus
+    - view discovered letters and words respectively
+    - discover a random letter / discover a specific word
+- add notifications for invalid actions done by user
+    - cannot purchase due to insufficient funds
+    - cannot discover word due to
+        - invalid word
+        - have not discovered all the letters in the word
+        - already discovered that word
+- add "a" and "i" into the dictionary
+- add time to notifications
+
+## Coding update
+- maintain a dictionary of words
+- some code refactoring
+    - made functions for reusable code
+    - create functions like `Game.consume_resource` and `Game.gain_resource`, to decrease/increase resources, round final resource amounts, and to trigger an update to the HTML
+
 # v[0.1.0](https://github.com/weiseng18/alphabet/releases/tag/0.1.0) - 2021-01-14
 
 This is the first release, which includes a basic UI, and `Game.run` which runs 60 times a second, and it will help to trigger a print (and "printing" animation) when necessary. Users are given 10000 starting money for testing purposes, the actual starting amount will be much less in future.
