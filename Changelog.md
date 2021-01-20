@@ -1,3 +1,17 @@
+# v[0.3.0](https://github.com/weiseng18/alphabet/releases/tag/0.3.0) - 2021-01-20
+
+This update mainly features auto discovering of new words.
+
+## Content update
+- purchase upgrade to discover new words automatically
+
+## Coding update
+- maintain a dictionary of words
+- some code refactoring
+    - shift order of functions
+    - rename functions
+    - create functions like `Game.cannotAfford`, to check if you cannot afford to perform an action
+
 # v[0.2.0](https://github.com/weiseng18/alphabet/releases/tag/0.2.0) - 2021-01-19
 
 This update mainly features the letter and word menus, and functionality related to them. It also features more types of notifications so that the game is somewhat interactive.
