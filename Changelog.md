@@ -1,3 +1,26 @@
+# v[0.4.0](https://github.com/weiseng18/alphabet/releases/tag/0.4.0) - 2021-01-21
+
+- made `#notifications` div scrollable instead of letting it spill out when it overflows
+
+## Improved notifications logic 
+The logic for dealing with duplicate notifications has been greatly improved. This somewhat fixes issue #2.
+
+For notifications that came from an action that was triggered automatically,
+- If the notification hasn't been made in the past 30 seconds, delete the old notification, and send a new one
+    - If there are no other notifications in this time frame, this will look like the top most notification has an active clock
+![time](https://user-images.githubusercontent.com/20338724/105331356-5462f100-5c0e-11eb-8ea0-e3221cbb301f.gif)
+
+- Otherwise, just send a new notification
+
+For notifications that came from an action that was triggered manually,
+- If the notification hasn't been made in the past 5 seconds, delete the old notification, and send a new one with a counter
+![money](https://user-images.githubusercontent.com/20338724/105331805-d521ed00-5c0e-11eb-839c-93ada1817e17.gif)
+
+- Otherwise, just send a new notification
+
+## Bug fix
+- Fixed incorrect parameters for `Array.splice` method
+
 # v[0.3.0](https://github.com/weiseng18/alphabet/releases/tag/0.3.0) - 2021-01-20
 
 This update mainly features auto discovering of new words.
