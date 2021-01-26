@@ -1,3 +1,18 @@
+# v[0.5.0](https://github.com/weiseng18/alphabet/releases/tag/0.5.0) - 2021-01-26
+
+## content update
+
+- `fontSize` upgrade works as intended now, so the length of a discovered word is at most equal to the level of `fontSize`
+- created a revenue formula for printing a word
+    - replaces previous placeholder formula where money earned is equal to word length
+    - works like Scrabble's point system now
+
+## coding update
+
+- added rounding to 2dp at a few more instances
+- `paperTraySize` (paper tray capacity) should always be an integer now
+- added some comments
+
 # v[0.4.0](https://github.com/weiseng18/alphabet/releases/tag/0.4.0) - 2021-01-21
 
 - made `#notifications` div scrollable instead of letting it spill out when it overflows
