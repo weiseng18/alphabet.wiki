@@ -6,15 +6,15 @@
 
 - previously, user is forced to discover a letter immediately when the game begins
     - this is now removed, so that the user can explore the game
-    - added notification to prompt user to discover a letter
+    - added notification to prompt user to discover a letter  
 ![image](https://user-images.githubusercontent.com/20338724/106109964-1709e080-6185-11eb-9bfa-47c7312b87b1.png)
 
-- added notification to prompt user to discover a word, after discovering the first letter
+- added notification to prompt user to discover a word, after discovering the first letter  
 ![image](https://user-images.githubusercontent.com/20338724/106114298-5f77cd00-618a-11eb-8682-d33cd8571e9a.png)
 
 - previously, if `Game.possible_words.length == 0` (i.e. cannot discover any more new words), `Game.auto_word` did not run (i.e. the game did not even allow `Game.discover_word` to be called).
     - this is now changed - `Game.auto_word` and `Game.discover_word` will be called, but there will be a check inside `Game.discover_word` to terminate it
-    - also added notification with suggestion to user
+    - also added notification with suggestion to user  
 ![image](https://user-images.githubusercontent.com/20338724/106109895-022d4d00-6185-11eb-8fb2-0ad028800ad6.png)
 
 - pressing `Enter` key while inside the area for manually discovering words now triggers `discover_word`
