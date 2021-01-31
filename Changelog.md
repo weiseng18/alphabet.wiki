@@ -1,3 +1,5 @@
+discontinuing this since [github releases page](https://github.com/weiseng18/alphabet/releases) looks much cleaner and does the same thing
+
 # v[0.6.0](https://github.com/weiseng18/alphabet/releases/tag/0.6.0) - 2021-01-28
 
 ## Functionality update
